@@ -2,7 +2,7 @@
 
 *Which class of proxy does a public web target actually require?*
 
-Measured, not asserted. Published by [BotProxy](https://botproxy.net) — see
+Measured, not asserted. Published by [BotProxy](https://botproxy.com) — see
 [Bias and conflict of interest](#bias-and-conflict-of-interest).
 
 **What class of proxy does a given public web target actually require?**
