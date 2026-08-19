@@ -36,8 +36,8 @@ import urllib.robotparser
 from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-USER_AGENT = ("BotProxyBenchmark/1.0 (+https://botproxy.net/benchmark; "
-              "benchmark@botproxy.net)")
+USER_AGENT = ("BotProxyBenchmark/1.0 (+https://botproxy.com/benchmark; "
+              "support@botproxy.net)")
 
 
 # Some sites refuse an unfamiliar User-Agent outright -- several US state

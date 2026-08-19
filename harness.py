@@ -61,10 +61,10 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Contactable identification. §2 of the brief: identify the traffic honestly.
-USER_AGENT = ("BotProxyBenchmark/1.0 (+https://botproxy.net/benchmark; "
-              "benchmark@botproxy.net)")
-CONTACT_EMAIL = "benchmark@botproxy.net"
-CONTACT_URL = "https://botproxy.net/benchmark"
+USER_AGENT = ("BotProxyBenchmark/1.0 (+https://botproxy.com/benchmark; "
+              "support@botproxy.net)")
+CONTACT_EMAIL = "support@botproxy.net"
+CONTACT_URL = "https://botproxy.com/benchmark"
 
 # Markers that identify an interstitial or challenge rather than the page.
 # Ordered: the first match wins, so vendor-specific markers precede generic ones.

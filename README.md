@@ -62,7 +62,7 @@ are not comparable.
 | `bytes` | response size, the input to cost per 1,000 pages |
 | `elapsed_ms` | wall-clock, including proxy hops |
 | `tls_verified` | false on the Anti-Detect arm only, and that is inherent |
-| `exit_ip` | the address the target actually saw |
+| `exit_ip` | pseudonymised label for the exit the target saw (see redactions) |
 
 Outcomes: `success`, `soft_block`, `challenge`, `blocked` (403),
 `rate_limited` (429), `server_error`, `auth_required`, `other_status`, `error`.
@@ -87,7 +87,7 @@ and why. Exclusions are published, never silently omitted.
 - The harness never runs faster than its politeness floor or the target's own
   `Crawl-delay`, whichever is slower.
 - The User-Agent is contactable: `BotProxyBenchmark/1.0
-  (+https://botproxy.net/benchmark; benchmark@botproxy.net)`.
+  (+https://botproxy.com/benchmark; support@botproxy.net)`.
 - Volume is deliberately low. This measures pass rate and efficiency, not
   throughput; it is not a load test of public infrastructure.
 - Where an official API or bulk download exists it is recorded in
@@ -123,8 +123,13 @@ on the robots fetch masquerading as a policy decision. Both scripts share
 - Arms differ in TLS verification (see `tls_verified`); this is a property of
   MITM fingerprinting, not a harness choice.
 - Exit IPs rotate between arms by design, so a per-arm result blends pool
-  quality with the variable under test. Exit addresses are recorded so a reader
-  can check for a single unlucky exit.
+  quality with the variable under test. Exit labels are recorded so a reader can
+  check whether an arm leaned on a single unlucky exit.
+- `X-Proxy-Ip` is emitted on the CONNECT response, which HTTP clients do not
+  expose for HTTPS tunnels, so per-request exit attribution is unavailable and
+  every row carries the exit sampled at arm startup. Rotation was verified
+  out-of-band (a pinned session returned 1 distinct address across 6 requests, a
+  rotating one returned 6 of 6).
 - Round count is small by design. This measures whether a tier works, not
   long-run stability under sustained load.
 
