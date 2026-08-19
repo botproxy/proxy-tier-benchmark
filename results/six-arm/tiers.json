@@ -1,0 +1,2103 @@
+[
+  {
+    "target": "aliexpress_item",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_sticky",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 77606.0,
+        "p50_ms": 435,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.6,
+        "requests": 10,
+        "bytes_per_success": 77606.0,
+        "p50_ms": 672,
+        "outcomes": {
+          "success": 6,
+          "challenge": 4
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.8,
+        "requests": 10,
+        "bytes_per_success": 77606.1,
+        "p50_ms": 1416,
+        "outcomes": {
+          "success": 8,
+          "challenge": 2
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 77606.0,
+        "p50_ms": 1423,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 77606.2,
+        "p50_ms": 936,
+        "outcomes": {
+          "challenge": 1,
+          "success": 9
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 77606.0,
+        "p50_ms": 3504,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "canva_template",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_sticky",
+    "best_success_rate": 0.4,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 149,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.1,
+        "requests": 10,
+        "bytes_per_success": 8016.0,
+        "p50_ms": 766,
+        "outcomes": {
+          "blocked": 9,
+          "success": 1
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.3,
+        "requests": 10,
+        "bytes_per_success": 8372.3,
+        "p50_ms": 811,
+        "outcomes": {
+          "blocked": 7,
+          "success": 3
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.4,
+        "requests": 10,
+        "bytes_per_success": 925339.5,
+        "p50_ms": 2524,
+        "outcomes": {
+          "challenge": 6,
+          "success": 4
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.2,
+        "requests": 10,
+        "bytes_per_success": 926536.0,
+        "p50_ms": 1371,
+        "outcomes": {
+          "challenge": 8,
+          "success": 2
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 2121,
+        "outcomes": {
+          "challenge": 9,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "es_pappers_api",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 291927.0,
+        "p50_ms": 1069,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 291927.0,
+        "p50_ms": 1350,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 291927.0,
+        "p50_ms": 1317,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 291927.0,
+        "p50_ms": 2246,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 291927.0,
+        "p50_ms": 1826,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 291927.0,
+        "p50_ms": 4444,
+        "outcomes": {
+          "success": 9,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "in_epfindia",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_sticky",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 51828.1,
+        "p50_ms": 1442,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 51827.6,
+        "p50_ms": 1502,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 51828.0,
+        "p50_ms": 1694,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 51828.1,
+        "p50_ms": 2817,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.8,
+        "requests": 10,
+        "bytes_per_success": 51824.6,
+        "p50_ms": 2527,
+        "outcomes": {
+          "error": 2,
+          "success": 8
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1332,
+        "outcomes": {
+          "server_error": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "steam_app",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 184366.1,
+        "p50_ms": 375,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 184437.0,
+        "p50_ms": 448,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 183908.1,
+        "p50_ms": 787,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 183938.9,
+        "p50_ms": 902,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 184191.2,
+        "p50_ms": 658,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 184364.1,
+        "p50_ms": 1591,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "uk_companies_house",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36793.0,
+        "p50_ms": 539,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36793.0,
+        "p50_ms": 1239,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36793.0,
+        "p50_ms": 2019,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36793.0,
+        "p50_ms": 910,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36793.0,
+        "p50_ms": 1007,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 36793.0,
+        "p50_ms": 2217,
+        "outcomes": {
+          "success": 9,
+          "error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 484,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 1127,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 1930,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 1705,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 1609,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.7,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 3877,
+        "outcomes": {
+          "success": 7,
+          "error": 2,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_al_medical",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 30493.0,
+        "p50_ms": 383,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 30493.0,
+        "p50_ms": 782,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 30493.0,
+        "p50_ms": 802,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 30493.0,
+        "p50_ms": 969,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 30493.0,
+        "p50_ms": 859,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 30493.0,
+        "p50_ms": 2074,
+        "outcomes": {
+          "server_error": 1,
+          "success": 9
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_ar_sos_search",
+    "minimum_viable_tier": "residential",
+    "tier_key": "residential",
+    "best_arm": "residential",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 360,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1012,
+        "outcomes": {
+          "challenge": 3,
+          "blocked": 7
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 919,
+        "outcomes": {
+          "blocked": 7,
+          "challenge": 3
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.3,
+        "requests": 10,
+        "bytes_per_success": 18718.0,
+        "p50_ms": 1075,
+        "outcomes": {
+          "success": 3,
+          "blocked": 7
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.2,
+        "requests": 10,
+        "bytes_per_success": 18718.0,
+        "p50_ms": 1013,
+        "outcomes": {
+          "blocked": 8,
+          "success": 2
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 18718.0,
+        "p50_ms": 3395,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.1123
+  },
+  {
+    "target": "us_az_realestate",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "direct",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 132,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.8,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 370,
+        "outcomes": {
+          "success": 8,
+          "blocked": 2
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.6,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 385,
+        "outcomes": {
+          "success": 6,
+          "blocked": 4
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.4,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 459,
+        "outcomes": {
+          "success": 4,
+          "blocked": 6
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.5,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 450,
+        "outcomes": {
+          "blocked": 5,
+          "success": 5
+        }
+      },
+      "residential": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 1479,
+        "outcomes": {
+          "success": 9,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_bacb_registry",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 206878.0,
+        "p50_ms": 644,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 206877.8,
+        "p50_ms": 1948,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 206877.8,
+        "p50_ms": 1458,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 206878.0,
+        "p50_ms": 2180,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 206878.0,
+        "p50_ms": 2396,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 206877.9,
+        "p50_ms": 4534,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_ca_dca_lookup",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "direct",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 47717.0,
+        "p50_ms": 984,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 47717.0,
+        "p50_ms": 913,
+        "outcomes": {
+          "success": 9,
+          "blocked": 1
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.8,
+        "requests": 10,
+        "bytes_per_success": 47717.0,
+        "p50_ms": 1318,
+        "outcomes": {
+          "success": 8,
+          "blocked": 2
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.8,
+        "requests": 10,
+        "bytes_per_success": 47717.0,
+        "p50_ms": 1330,
+        "outcomes": {
+          "success": 8,
+          "blocked": 2
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.7,
+        "requests": 10,
+        "bytes_per_success": 47717.0,
+        "p50_ms": 1109,
+        "outcomes": {
+          "success": 7,
+          "blocked": 3
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 47717.0,
+        "p50_ms": 2568,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_co_sos_biz",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 90,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 409,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 513,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1151,
+        "outcomes": {
+          "challenge": 9,
+          "blocked": 1
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1131,
+        "outcomes": {
+          "challenge": 8,
+          "blocked": 2
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1596,
+        "outcomes": {
+          "challenge": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_fl_broward_prop",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "direct",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 24610.0,
+        "p50_ms": 352,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.7,
+        "requests": 10,
+        "bytes_per_success": 24610.0,
+        "p50_ms": 395,
+        "outcomes": {
+          "success": 7,
+          "error": 3
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.5,
+        "requests": 10,
+        "bytes_per_success": 24610.0,
+        "p50_ms": 381,
+        "outcomes": {
+          "error": 5,
+          "success": 5
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.7,
+        "requests": 10,
+        "bytes_per_success": 24610.0,
+        "p50_ms": 2669,
+        "outcomes": {
+          "success": 7,
+          "server_error": 3
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.6,
+        "requests": 10,
+        "bytes_per_success": 24610.0,
+        "p50_ms": 2489,
+        "outcomes": {
+          "server_error": 4,
+          "success": 6
+        }
+      },
+      "residential": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 24610.0,
+        "p50_ms": 5670,
+        "outcomes": {
+          "success": 9,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_ia_sos_biz",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 177,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 680,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1103,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1204,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 461,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1884,
+        "outcomes": {
+          "challenge": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_in_bsd_search",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 129,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 595,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 576,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 734,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 371,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1435,
+        "outcomes": {
+          "soft_block": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_la_corasearch",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1008,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1402,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1349,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1573,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1445,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 2701,
+        "outcomes": {
+          "challenge": 8,
+          "server_error": 2
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_mn_search",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 48093.0,
+        "p50_ms": 530,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 48093.0,
+        "p50_ms": 1922,
+        "outcomes": {
+          "success": 9,
+          "error": 1
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 48093.0,
+        "p50_ms": 1788,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.6,
+        "requests": 10,
+        "bytes_per_success": 48093.0,
+        "p50_ms": 2163,
+        "outcomes": {
+          "success": 6,
+          "server_error": 4
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 48093.0,
+        "p50_ms": 1346,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.7,
+        "requests": 10,
+        "bytes_per_success": 48093.0,
+        "p50_ms": 7331,
+        "outcomes": {
+          "server_error": 3,
+          "success": 7
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_mo_sos_biz",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 30123,
+        "outcomes": {
+          "error": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 782,
+        "outcomes": {
+          "soft_block": 9,
+          "blocked": 1
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1100,
+        "outcomes": {
+          "blocked": 4,
+          "soft_block": 5,
+          "error": 1
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 462,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 480,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1348,
+        "outcomes": {
+          "blocked": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_nc_realestate",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 125,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 509,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1094,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 940,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 541,
+        "outcomes": {
+          "soft_block": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 2106,
+        "outcomes": {
+          "challenge": 9,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_nc_sos_biz",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 100,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 469,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 453,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 534,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 478,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1511,
+        "outcomes": {
+          "blocked": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_ne_corpsearch",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 30166,
+        "outcomes": {
+          "error": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 15386,
+        "outcomes": {
+          "challenge": 2,
+          "error": 8
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 15311,
+        "outcomes": {
+          "challenge": 4,
+          "error": 6
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 15728,
+        "outcomes": {
+          "server_error": 7,
+          "challenge": 3
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 15439,
+        "outcomes": {
+          "challenge": 5,
+          "server_error": 5
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 2480,
+        "outcomes": {
+          "challenge": 9,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_nv_clark_prop",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 7915.0,
+        "p50_ms": 321,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 7915.0,
+        "p50_ms": 544,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 7915.0,
+        "p50_ms": 992,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 7990.0,
+        "p50_ms": 1055,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 7990.0,
+        "p50_ms": 466,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 7990.0,
+        "p50_ms": 1727,
+        "outcomes": {
+          "success": 9,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_nv_esos",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 155,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 402,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 378,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 426,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 400,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1682,
+        "outcomes": {
+          "challenge": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_ri_corpsearch",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 30296.0,
+        "p50_ms": 147,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 30296.0,
+        "p50_ms": 809,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 30296.0,
+        "p50_ms": 544,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 45875.0,
+        "p50_ms": 816,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 45875.0,
+        "p50_ms": 672,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 45875.0,
+        "p50_ms": 1920,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_sec_edgar",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16501.0,
+        "p50_ms": 147,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16501.0,
+        "p50_ms": 789,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16501.0,
+        "p50_ms": 1650,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16682.7,
+        "p50_ms": 680,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16646.4,
+        "p50_ms": 535,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16646.4,
+        "p50_ms": 1381,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_tx_dallas_prop",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 34739.0,
+        "p50_ms": 268,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 34739.0,
+        "p50_ms": 703,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.8,
+        "requests": 10,
+        "bytes_per_success": 34739.0,
+        "p50_ms": 1308,
+        "outcomes": {
+          "success": 8,
+          "error": 2
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 39794.0,
+        "p50_ms": 1126,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 39794.0,
+        "p50_ms": 1085,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 39794.0,
+        "p50_ms": 2923,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_tx_harris_prop",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 154,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 478,
+        "outcomes": {
+          "challenge": 9,
+          "server_error": 1
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 451,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 466,
+        "outcomes": {
+          "challenge": 9,
+          "server_error": 1
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 332,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1821,
+        "outcomes": {
+          "challenge": 9,
+          "error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_tx_tdlr_lookup",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 187590.0,
+        "p50_ms": 541,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 187590.0,
+        "p50_ms": 966,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 187590.0,
+        "p50_ms": 1726,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 187590.0,
+        "p50_ms": 980,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 187590.0,
+        "p50_ms": 1062,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.7,
+        "requests": 10,
+        "bytes_per_success": 187590.0,
+        "p50_ms": 2679,
+        "outcomes": {
+          "success": 7,
+          "server_error": 3
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_ut_bes",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 490,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1277,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 802,
+        "outcomes": {
+          "blocked": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 2738,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 1332,
+        "outcomes": {
+          "challenge": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 3600,
+        "outcomes": {
+          "challenge": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_va_dhp_lookup",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 26534.0,
+        "p50_ms": 162,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 26534.0,
+        "p50_ms": 551,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 26534.0,
+        "p50_ms": 860,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 26534.0,
+        "p50_ms": 1403,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 26534.0,
+        "p50_ms": 1280,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 26534.0,
+        "p50_ms": 1971,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_wa_king_prop",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "ad_rotating",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 51816.0,
+        "p50_ms": 501,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 51816.0,
+        "p50_ms": 1589,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 51816.0,
+        "p50_ms": 645,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_sticky": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 53372.0,
+        "p50_ms": 1614,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "ad_rotating": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 53372.0,
+        "p50_ms": 750,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 53372.0,
+        "p50_ms": 2073,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  }
+]

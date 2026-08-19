@@ -1,0 +1,74 @@
+[
+  {
+    "id": "us_sec_edgar",
+    "group": "dryrun",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K&dateb=&owner=include&count=10",
+    "expect": "Apple Inc",
+    "official_api": "https://www.sec.gov/edgar/sec-api-documentation",
+    "note": "robots.txt 2622 bytes via benchmark_ua",
+    "robots": "allowed",
+    "robots_url": "https://www.sec.gov/robots.txt",
+    "crawl_delay": null,
+    "robots_fetched_as": "benchmark_ua"
+  },
+  {
+    "id": "uk_companies_house",
+    "group": "dryrun",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/00445790",
+    "expect": "TESCO",
+    "official_api": "https://developer.company-information.service.gov.uk/",
+    "note": "no robots.txt (HTTP 404)",
+    "robots": "allowed",
+    "robots_url": "https://find-and-update.company-information.service.gov.uk/robots.txt",
+    "crawl_delay": null,
+    "robots_fetched_as": "benchmark_ua"
+  },
+  {
+    "id": "uk_fsa_hygiene",
+    "group": "dryrun",
+    "url": "https://ratings.food.gov.uk/",
+    "expect": "hygiene rating",
+    "official_api": "https://api.ratings.food.gov.uk/help",
+    "note": "no robots.txt (HTTP 404)",
+    "robots": "allowed",
+    "robots_url": "https://ratings.food.gov.uk/robots.txt",
+    "crawl_delay": null,
+    "robots_fetched_as": "benchmark_ua"
+  },
+  {
+    "id": "us_az_real_estate",
+    "group": "dryrun",
+    "url": "https://azre.gov/",
+    "expect": "Real Estate",
+    "official_api": null,
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 403",
+    "robots": "unreachable",
+    "robots_url": "https://azre.gov/robots.txt",
+    "crawl_delay": null,
+    "robots_fetched_as": null
+  },
+  {
+    "id": "us_oh_sos",
+    "group": "dryrun",
+    "url": "https://www.ohiosos.gov/businesses/",
+    "expect": "business",
+    "official_api": null,
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 403",
+    "robots": "unreachable",
+    "robots_url": "https://www.ohiosos.gov/robots.txt",
+    "crawl_delay": null,
+    "robots_fetched_as": null
+  },
+  {
+    "id": "us_nc_real_estate",
+    "group": "dryrun",
+    "url": "https://www.ncrec.gov/",
+    "expect": "Real Estate",
+    "official_api": null,
+    "note": "robots.txt 192 bytes via browser_ua (after benchmark_ua:HTTP 403)",
+    "robots": "allowed",
+    "robots_url": "https://www.ncrec.gov/robots.txt",
+    "crawl_delay": null,
+    "robots_fetched_as": "browser_ua"
+  }
+]

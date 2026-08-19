@@ -1,0 +1,51 @@
+id,group,url,status,bytes,text_chars,ms,title,challenge,error,text_head
+us_nursys_lookup,t1_licensing,https://www.nursys.com/LQC/LQCSearch.aspx,200,1164,83,155,,imperva_incapsula,,Request unsuccessful. Incapsula incident ID: 1024000041666966419-732614617812959527
+us_boardsofnursing,t1_licensing,https://www.ncsbn.org/licensure-and-nurse-licensure-compact.page,404,32313,1311,196,404 Page Not Found | NCSBN,recaptcha,,404 Page Not Found | NCSBN --> --> Skip to Main Content Member Sign In Exams Nursing Regulation Compacts Polic
+us_bacb_registry,t1_licensing,https://www.bacb.com/services/o.php?page=101135,200,206872,7645,601,Behavior Analyst Certification Board,,,END global site tag - Google Analytics G4 --> Behavior Analyst Certification Board Menu My Account About About
+us_az_realestate,t1_licensing,https://azre.gov/public-database-search,404,41410,2029,358,Page not found | Department of Real Estate,,,Page not found | Department of Real Estate Skip to main content State of Arizona Visit OpenBooks Ombudsman Cit
+us_nc_realestate,t1_licensing,https://www.ncrec.gov/Licensee/Search,202,0,0,121,,,,
+us_al_medical,t1_licensing,https://www.albme.gov/resources/licensees/license-lookup/,404,26284,2455,290,Alabama Board of Medical Examiners & Medical Licensure Commission,,,Alabama Board of Medical Examiners & Medical Licensure Commission ALBME Licensee Gateway Licensee Search Conta
+us_va_dhp_lookup,t1_licensing,https://dhp.virginia.gov/lookup/,,0,0,30047,,,ConnectTimeout,
+us_ca_dca_lookup,t1_licensing,https://search.dca.ca.gov/,200,47717,12197,956,Search - DCA,,,Search - DCA --> Skip to Main Content Menu G N I D A O L Your web browser is out of date. Update your browser 
+us_tx_tdlr_lookup,t1_licensing,https://www.tdlr.texas.gov/LicenseSearch/,200,187590,23495,649,TDLR Active License Search,,,TDLR Active License Search Loading... Please Wait --> TDLR License Data Search &nbsp;(Active Licenses only) Se
+us_fl_sunbiz_search,t1_business,https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?inquiryType=EntityName&searchTerm=publix,403,5933,16,90,Just a moment...,cloudflare_challenge,,Just a moment...
+us_ne_corpsearch,t1_business,https://www.nebraska.gov/sos/corp/corpsearch.cgi,,0,0,30123,,,ReadTimeout,
+us_ut_bes,t1_business,https://secure.utah.gov/bes/,403,4566,788,540,Attention Required! | Cloudflare,cloudflare_block,,"Attention Required! | Cloudflare Please enable cookies. Sorry, you have been blocked You are unable to access "
+us_co_sos_biz,t1_business,https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do,403,5490,774,129,Attention Required! | Cloudflare,cloudflare_challenge,,"Attention Required! | Cloudflare Please enable cookies. Sorry, you have been blocked You are unable to access "
+us_nc_sos_biz,t1_business,https://www.sosnc.gov/online_services/search/by_title/_Business_Registration,403,5821,16,88,Just a moment...,cloudflare_challenge,,Just a moment...
+us_ma_corpweb,t1_business,https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSearch.aspx,200,212,0,131,,imperva_incapsula,,
+us_mo_sos_biz,t1_business,https://bsd.sos.mo.gov/search/business/businessSearch.aspx,,0,0,30103,,,ReadTimeout,
+us_tn_bear,t1_business,https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx,,0,0,30041,,,ConnectTimeout,
+us_wi_corpsearch,t1_business,https://www.wdfi.org/apps/CorpSearch/Search.aspx,,0,0,20018,,,ConnectionError,
+us_al_corpname,t1_business,https://arc-sos.state.al.us/CGI/CORPNAME.MBR/INPUT,200,43223,7047,346,Business Entity Records | Alabama Secretary of State,,,Business Entity Records | Alabama Secretary of State Skip to main content Alabama Secretary of State Main navi
+us_la_corasearch,t1_business,https://coraweb.sos.la.gov/CommercialSearch/CommercialSearch.aspx,200,24598,845,1018,Search for Louisiana Business Filings,recaptcha,,Search for Louisiana Business Filings HOME &times; Session Warning: Your Session will expire in Search Disclai
+us_ok_sos_corp,t1_business,https://www.sos.ok.gov/corp/corpInquiryFind.aspx,,0,0,74,,,SSLError,
+us_in_bsd_search,t1_business,https://bsd.sos.in.gov/publicbusinesssearch,202,0,0,139,,,,
+us_ar_sos_search,t1_business,https://www.sos.arkansas.gov/corps/search_all.php,403,919,553,368,ERROR: The request could not be satisfied,,,ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We ca
+us_ia_sos_biz,t1_business,https://sos.iowa.gov/search/business/search.aspx,200,100215,4974,143,Business Entities Search,cloudflare_challenge,,Business Entities Search This is the official website of the Iowa Secretary of State Here&#039;s how you know 
+us_ri_corpsearch,t1_business,https://business.sos.ri.gov/CorpWeb/CorpSearch/CorpSearch.aspx,200,30296,1122,151,RI Business Portal,,,RI Business Portal --> --> --> --> Home Business Services Elections Civics and Education Search for an entity 
+us_ak_entities,t1_business,https://www.commerce.alaska.gov/cbp/main/search/entities,403,770,54,668,alaska.gov,datadome,,alaska.gov Please enable JS and disable any ad blocker
+us_hi_search,t1_business,https://hbe.ehawaii.gov/documents/search.html,200,595,249,328,,,,The Business Registration Division new online portal can be found at https://hbe.dcca.hawaii.gov/. All service
+us_oh_sos_biz,t1_business,https://businesssearch.ohiosos.com/,,0,0,14019,,,ConnectionError,
+us_ga_ecorp,t1_business,https://ecorp.sos.ga.gov/BusinessSearch,403,5598,16,84,Just a moment...,cloudflare_challenge,,Just a moment...
+us_nv_esos,t1_business,https://esos.nv.gov/EntitySearch/OnlineEntitySearch,200,212,0,115,,imperva_incapsula,,
+us_mn_search,t1_business,https://mblsportal.sos.state.mn.us/Business/Search,200,48026,5271,469,Business Filings Online,,,Business Filings Online Skip to main content MENU Toggle navigation Office Of The Minnesota Secretary Of State
+us_fl_miamidade_prop,t1_property,https://www.miamidade.gov/Apps/PA/propertysearch/,200,30878,19,438,Property Search,,,Property Search -->
+us_fl_broward_prop,t1_property,https://bcpa.net/RecInfo.asp,200,24610,2133,358,Marty Kiar - Broward County Property Appraiser,,,Marty Kiar - Broward County Property Appraiser function googleTranslateElementInit() { new google.translate.Tr
+us_tx_harris_prop,t1_property,https://hcad.org/property-search/,404,51106,3175,559,404,cloudflare_challenge,,404 --> Harris Central Appraisal District homepage Search Search Contact --> &nbsp; &nbsp; &nbsp; --> Harris C
+us_tx_dallas_prop,t1_property,https://www.dallascad.org/SearchAddr.aspx,200,34738,2393,315,DCAD: Find Property By Street Address,,,DCAD: Find Property By Street Address Home &nbsp;|&nbsp; Find&nbsp;Property &nbsp;|&nbsp; Contact Us &nbsp;&nb
+us_az_maricopa_prop,t1_property,https://mcassessor.maricopa.gov/mcs/,200,25163,259,413,Page not found: Maricopa County Assessor's Office,,,Page not found: Maricopa County Assessor's Office 404 There was a internal error detected and operation has st
+us_nv_clark_prop,t1_property,https://maps.clarkcountynv.gov/assessor/AssessorParcelDetail/,200,7915,484,313,Clark County Assessor,,,Clark County Assessor Parcel Detail Various parcel attribute values Parcel History Ownership history Parcel Sa
+us_wa_king_prop,t1_property,https://blue.kingcounty.com/assessor/eRealProperty/,200,51807,5460,703,King County Department of Assessments: eReal Property,,,King County Department of Assessments: eReal Property skip to main content Home How do I... Apply for Permits 
+us_il_cook_prop,t1_property,https://www.cookcountyassessor.com/address-search,403,919,553,258,ERROR: The request could not be satisfied,,,ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We ca
+es_pappers_api,t2_intl,https://pappers.es/api/search?q=telefonica,200,291475,291475,1272,,,,"{""results"":[{""entity_number"":""1000240742137"",""country_code"":""ES"",""name"":""TELEFONICA FINANZAS SA"",""secondary_na"
+in_epfindia,t2_intl,https://unifiedportal-mem.epfindia.gov.in/memberinterface/,200,51225,3801,1719,Member Home,,,"Member Home --> Screen Reader Access A- A A+ Employees' Provident Fund Organisation, India Ministry of Labour "
+steam_app,t3_hard,https://store.steampowered.com/app/730/CounterStrike_2/,200,184262,9409,334,Counter-Strike 2 on Steam,,,Counter-Strike 2 on Steam Sign in Store Home Discovery Queue Wishlist Points Shop News Charts Community Home D
+osm_way,t3_hard,https://www.openstreetmap.org/way/26659127,200,42983,1536,425,Way: ‪Pastower Straße‬ (‪26659127‬) | OpenStreetMap,,,Way: ‪Pastower Straße‬ (‪26659127‬) | OpenStreetMap OpenStreetMap Where is this? GraphHopper OSRM Valhalla Rou
+pinterest_pin,t3_hard,https://www.pinterest.com/pin/1688918733523/,200,1067202,185,389,,generic_captcha,,Skip to content When autocomplete results are available use up and down arrows to review and enter to select. 
+uk_national_lottery,t3_hard,https://www.national-lottery.co.uk/results/lotto/draw-history,,0,0,8015,,,ConnectionError,
+canva_template,t3_hard,https://www.canva.com/templates/,403,754900,150,170,Canva,cloudflare_challenge,,"Canva We’ll have you designing again soon If you can’t get past this page, visit the Help Centre to see why th"
+aliexpress_item,t3_hard,https://www.aliexpress.com/item/1005006123456789.html,200,75214,1172,750,,,,"Aliexpress I&#39;m shopping for... Help Help Center , Disputes &amp; Reports , Return&amp;refund policy , Repo"
+us_sec_edgar,t4_control,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K&dateb=&owner=include&count=10,200,16501,3058,124,EDGAR Search Results,,,EDGAR Search Results SEC.gov EDGAR Latest Filings Filings search tools EDGAR Company Search Results SEC Home &
+uk_companies_house,t4_control,https://find-and-update.company-information.service.gov.uk/company/00445790,200,36778,2150,617,TESCO PLC overview - Find and update company information - GOV.UK,,,TESCO PLC overview - Find and update company information - GOV.UK Cookies on Companies House services We use s
+uk_fsa_hygiene,t4_control,https://ratings.food.gov.uk/business/1000023,200,119177,10076,472,Search for ratings | Food Hygiene Ratings,,,Search for ratings | Food Hygiene Ratings Skip to main content Food Standards Agency - Frontpage Contact Engli

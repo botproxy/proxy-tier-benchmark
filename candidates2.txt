@@ -1,0 +1,11 @@
+us_az_realestate|https://azre.gov/|t1_licensing
+us_al_medical|https://www.albme.gov/|t1_licensing
+us_va_dhp_lookup|https://www.dhp.virginia.gov/|t1_licensing
+us_tx_harris_prop|https://public.hcad.org/records/quicksearch.asp|t1_property
+us_az_maricopa_prop|https://mcassessor.maricopa.gov/|t1_property
+us_fl_miamidade_api|https://www.miamidade.gov/Apps/PA/PApublicServiceProxy/PaServicesProxy.ashx?Operation=GetPropertySearchByFolio&clientAppName=PropertySearch&folioNumber=0141070000010|t1_property
+aliexpress_item|https://www.aliexpress.com/item/1005005167379524.html|t3_hard
+uk_national_lottery|https://www.national-lottery.co.uk/|t3_hard
+us_ne_corpsearch|https://www.nebraska.gov/sos/corp/corpsearch.cgi|t1_business
+us_oh_sos_biz|https://businesssearch.ohiosos.com/|t1_business
+us_mo_sos_biz|https://bsd.sos.mo.gov/search/business/businessSearch.aspx|t1_business

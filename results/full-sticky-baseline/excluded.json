@@ -1,0 +1,77 @@
+[
+  {
+    "id": "us_nursys_lookup",
+    "robots": "unreachable",
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 302"
+  },
+  {
+    "id": "us_al_corpname",
+    "robots": "disallowed",
+    "note": "robots.txt 113 bytes via benchmark_ua"
+  },
+  {
+    "id": "us_fl_sunbiz_search",
+    "robots": "unreachable",
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 403"
+  },
+  {
+    "id": "us_ma_corpweb",
+    "robots": "unreachable",
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 302"
+  },
+  {
+    "id": "us_tn_bear",
+    "robots": "unreachable",
+    "note": "benchmark_ua:<urlopen error timed out>; browser_ua:<urlopen error timed out>"
+  },
+  {
+    "id": "us_wi_corpsearch",
+    "robots": "unreachable",
+    "note": "benchmark_ua:<urlopen error [Errno -3] Temporary failure in name resoluti; browser_ua:<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "id": "us_ok_sos_corp",
+    "robots": "unreachable",
+    "note": "benchmark_ua:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ; browser_ua:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  },
+  {
+    "id": "us_ak_entities",
+    "robots": "unreachable",
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 403"
+  },
+  {
+    "id": "us_oh_sos_biz",
+    "robots": "unreachable",
+    "note": "benchmark_ua:<urlopen error [Errno -3] Temporary failure in name resoluti; browser_ua:<urlopen error [Errno -3] Temporary failure in name resoluti"
+  },
+  {
+    "id": "us_ga_ecorp",
+    "robots": "unreachable",
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 403"
+  },
+  {
+    "id": "us_az_maricopa_prop",
+    "robots": "disallowed",
+    "note": "robots.txt 100 bytes via benchmark_ua"
+  },
+  {
+    "id": "us_il_cook_prop",
+    "robots": "unreachable",
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 403"
+  },
+  {
+    "id": "osm_way",
+    "robots": "disallowed",
+    "note": "robots.txt 886 bytes via benchmark_ua"
+  },
+  {
+    "id": "pinterest_pin",
+    "robots": "disallowed",
+    "note": "robots.txt 30977 bytes via benchmark_ua"
+  },
+  {
+    "id": "uk_national_lottery",
+    "robots": "unreachable",
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 403"
+  }
+]

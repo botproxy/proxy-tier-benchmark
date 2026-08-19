@@ -1,0 +1,234 @@
+[
+  {
+    "target": "uk_companies_house",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "dc_antidetect",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36779.0,
+        "p50_ms": 535,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_plain": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36779.0,
+        "p50_ms": 584,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_antidetect": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36779.0,
+        "p50_ms": 584,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 36779.0,
+        "p50_ms": 2367,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "dc_antidetect",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 168,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_plain": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 169,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_antidetect": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 440,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 119185.0,
+        "p50_ms": 1882,
+        "outcomes": {
+          "success": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_az_real_estate",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "dc_antidetect",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 19,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_plain": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 27,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_antidetect": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 168,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.8,
+        "requests": 10,
+        "bytes_per_success": 50972.0,
+        "p50_ms": 1832,
+        "outcomes": {
+          "success": 8,
+          "error": 2
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  },
+  {
+    "target": "us_nc_real_estate",
+    "minimum_viable_tier": "none_sufficient",
+    "tier_key": "none_sufficient",
+    "best_arm": "dc_antidetect",
+    "best_success_rate": 0.0,
+    "arms": {
+      "direct": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 17,
+        "outcomes": {
+          "other_status": 10
+        }
+      },
+      "dc_plain": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 14,
+        "outcomes": {
+          "other_status": 10
+        }
+      },
+      "dc_antidetect": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 168,
+        "outcomes": {
+          "other_status": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.0,
+        "requests": 10,
+        "bytes_per_success": null,
+        "p50_ms": 2150,
+        "outcomes": {
+          "challenge": 10
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": null
+  },
+  {
+    "target": "us_sec_edgar",
+    "minimum_viable_tier": "none (no proxy needed)",
+    "tier_key": "direct",
+    "best_arm": "dc_antidetect",
+    "best_success_rate": 1.0,
+    "arms": {
+      "direct": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16501.0,
+        "p50_ms": 13,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_plain": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16501.0,
+        "p50_ms": 15,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "dc_antidetect": {
+        "success_rate": 1.0,
+        "requests": 10,
+        "bytes_per_success": 16610.2,
+        "p50_ms": 116,
+        "outcomes": {
+          "success": 10
+        }
+      },
+      "residential": {
+        "success_rate": 0.9,
+        "requests": 10,
+        "bytes_per_success": 16581.9,
+        "p50_ms": 1682,
+        "outcomes": {
+          "success": 9,
+          "server_error": 1
+        }
+      }
+    },
+    "cost_per_1000_pages_usd": 0.0
+  }
+]

@@ -1,0 +1,57 @@
+# id|url|group
+# --- Tier 1: registry / licensing (from production logs) ---
+us_nursys_lookup|https://www.nursys.com/LQC/LQCSearch.aspx|t1_licensing
+us_boardsofnursing|https://www.ncsbn.org/licensure-and-nurse-licensure-compact.page|t1_licensing
+us_bacb_registry|https://www.bacb.com/services/o.php?page=101135|t1_licensing
+us_az_realestate|https://azre.gov/public-database-search|t1_licensing
+us_nc_realestate|https://www.ncrec.gov/Licensee/Search|t1_licensing
+us_al_medical|https://www.albme.gov/resources/licensees/license-lookup/|t1_licensing
+us_va_dhp_lookup|https://dhp.virginia.gov/lookup/|t1_licensing
+us_ca_dca_lookup|https://search.dca.ca.gov/|t1_licensing
+us_tx_tdlr_lookup|https://www.tdlr.texas.gov/LicenseSearch/|t1_licensing
+# --- Tier 1: state business entity search (GET-friendly) ---
+us_fl_sunbiz_search|https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?inquiryType=EntityName&searchTerm=publix|t1_business
+us_ne_corpsearch|https://www.nebraska.gov/sos/corp/corpsearch.cgi|t1_business
+us_ut_bes|https://secure.utah.gov/bes/|t1_business
+us_co_sos_biz|https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do|t1_business
+us_nc_sos_biz|https://www.sosnc.gov/online_services/search/by_title/_Business_Registration|t1_business
+us_ma_corpweb|https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSearch.aspx|t1_business
+us_mo_sos_biz|https://bsd.sos.mo.gov/search/business/businessSearch.aspx|t1_business
+us_tn_bear|https://tnbear.tn.gov/Ecommerce/FilingSearch.aspx|t1_business
+us_wi_corpsearch|https://www.wdfi.org/apps/CorpSearch/Search.aspx|t1_business
+us_al_corpname|https://arc-sos.state.al.us/CGI/CORPNAME.MBR/INPUT|t1_business
+us_la_corasearch|https://coraweb.sos.la.gov/CommercialSearch/CommercialSearch.aspx|t1_business
+us_ok_sos_corp|https://www.sos.ok.gov/corp/corpInquiryFind.aspx|t1_business
+us_in_bsd_search|https://bsd.sos.in.gov/publicbusinesssearch|t1_business
+us_ar_sos_search|https://www.sos.arkansas.gov/corps/search_all.php|t1_business
+us_ia_sos_biz|https://sos.iowa.gov/search/business/search.aspx|t1_business
+us_ri_corpsearch|https://business.sos.ri.gov/CorpWeb/CorpSearch/CorpSearch.aspx|t1_business
+us_ak_entities|https://www.commerce.alaska.gov/cbp/main/search/entities|t1_business
+us_hi_search|https://hbe.ehawaii.gov/documents/search.html|t1_business
+us_oh_sos_biz|https://businesssearch.ohiosos.com/|t1_business
+us_ga_ecorp|https://ecorp.sos.ga.gov/BusinessSearch|t1_business
+us_nv_esos|https://esos.nv.gov/EntitySearch/OnlineEntitySearch|t1_business
+us_mn_search|https://mblsportal.sos.state.mn.us/Business/Search|t1_business
+# --- Tier 1: county property / assessor ---
+us_fl_miamidade_prop|https://www.miamidade.gov/Apps/PA/propertysearch/|t1_property
+us_fl_broward_prop|https://bcpa.net/RecInfo.asp|t1_property
+us_tx_harris_prop|https://hcad.org/property-search/|t1_property
+us_tx_dallas_prop|https://www.dallascad.org/SearchAddr.aspx|t1_property
+us_az_maricopa_prop|https://mcassessor.maricopa.gov/mcs/|t1_property
+us_nv_clark_prop|https://maps.clarkcountynv.gov/assessor/AssessorParcelDetail/|t1_property
+us_wa_king_prop|https://blue.kingcounty.com/assessor/eRealProperty/|t1_property
+us_il_cook_prop|https://www.cookcountyassessor.com/address-search|t1_property
+# --- Tier 2: international registries with production traffic ---
+es_pappers_api|https://pappers.es/api/search?q=telefonica|t2_intl
+in_epfindia|https://unifiedportal-mem.epfindia.gov.in/memberinterface/|t2_intl
+# --- Tier 3: difficulty anchors ---
+steam_app|https://store.steampowered.com/app/730/CounterStrike_2/|t3_hard
+osm_way|https://www.openstreetmap.org/way/26659127|t3_hard
+pinterest_pin|https://www.pinterest.com/pin/1688918733523/|t3_hard
+uk_national_lottery|https://www.national-lottery.co.uk/results/lotto/draw-history|t3_hard
+canva_template|https://www.canva.com/templates/|t3_hard
+aliexpress_item|https://www.aliexpress.com/item/1005006123456789.html|t3_hard
+# --- Tier 4: controls (official API exists) ---
+us_sec_edgar|https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K&dateb=&owner=include&count=10|t4_control
+uk_companies_house|https://find-and-update.company-information.service.gov.uk/company/00445790|t4_control
+uk_fsa_hygiene|https://ratings.food.gov.uk/business/1000023|t4_control

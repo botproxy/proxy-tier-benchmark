@@ -1,0 +1,7 @@
+[
+  {
+    "id": "us_oh_sos",
+    "robots": "unreachable",
+    "note": "benchmark_ua:HTTP 403; browser_ua:HTTP 403"
+  }
+]

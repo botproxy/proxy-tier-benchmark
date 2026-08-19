@@ -1,0 +1,18 @@
+{
+  "proxy_host": "x.botproxy.net",
+  "proxy_port": 8080,
+  "timeout": 30,
+  "res_selector": "RS-US",
+  "credentials": {
+    "plain": {
+      "login": "bench-off",
+      "password": "REDACTED",
+      "_comment": "browser_profile empty -> Anti-Detect off. Pinned to one location so the only variable between the two datacenter arms is the fingerprint."
+    },
+    "antidetect": {
+      "login": "bench-on",
+      "password": "REDACTED",
+      "_comment": "browser_profile chrome131 -> Anti-Detect on. Same location pin, same account, same plan."
+    }
+  }
+}

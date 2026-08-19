@@ -1,0 +1,12 @@
+id,group,url,status,bytes,text_chars,ms,title,challenge,error,text_head
+us_az_realestate,t1_licensing,https://azre.gov/,200,50970,2827,135,Home | Department of Real Estate,,,Home | Department of Real Estate Skip to main content State of Arizona Visit OpenBooks Ombudsman Citizens Aide
+us_al_medical,t1_licensing,https://www.albme.gov/,200,30491,3790,623,Home | Alabama Board of Medical Examiners & Medical Licensure Commissi,,,Home | Alabama Board of Medical Examiners & Medical Licensure Commission ALBME Licensee Gateway Licensee Searc
+us_va_dhp_lookup,t1_licensing,https://www.dhp.virginia.gov/,200,26534,4405,152,Virginia Department of Health Professions,,,Virginia Department of Health Professions --> Public Resources File a Complaint License Lookup Subscriber Serv
+us_tx_harris_prop,t1_property,https://public.hcad.org/records/quicksearch.asp,404,2183,193,145,404 - File or directory not found.,cloudflare_challenge,,404 - File or directory not found. Server Error 404 - File or directory not found. The resource you are lookin
+us_az_maricopa_prop,t1_property,https://mcassessor.maricopa.gov/,200,58195,9441,414,Maricopa County Assessor's Office,,,﻿ Maricopa County Assessor's Office --> Eddie Cook Maricopa County Assessor --> OUR OFFICE COUNTY ASSESSOR ASS
+us_fl_miamidade_api,t1_property,https://www.miamidade.gov/Apps/PA/PApublicServiceProxy/PaServicesProxy.ashx?Operation=GetPropertySearchByFolio&clientAppName=PropertySearch&folioNumber=0141070000010,200,2095,0,394,,,,
+aliexpress_item,t3_hard,https://www.aliexpress.com/item/1005005167379524.html,200,77212,1172,843,,,,"Aliexpress I&#39;m shopping for... Help Help Center , Disputes &amp; Reports , Return&amp;refund policy , Repo"
+uk_national_lottery,t3_hard,https://www.national-lottery.co.uk/,403,919,553,12078,ERROR: The request could not be satisfied,,,ERROR: The request could not be satisfied 403 ERROR The request could not be satisfied. Request blocked. We ca
+us_ne_corpsearch,t1_business,https://www.nebraska.gov/sos/corp/corpsearch.cgi,,0,0,30163,,,ReadTimeout,
+us_oh_sos_biz,t1_business,https://businesssearch.ohiosos.com/,,0,0,20019,,,ConnectionError,
+us_mo_sos_biz,t1_business,https://bsd.sos.mo.gov/search/business/businessSearch.aspx,,0,0,30102,,,ReadTimeout,

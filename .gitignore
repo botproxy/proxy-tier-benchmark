@@ -1,0 +1,6 @@
+# Credentials. config.example.json is the template; config.json never ships.
+config.json
+__pycache__/
+*.pyc
+*~
+\#*\#

@@ -1,0 +1,264 @@
+[
+  {
+    "target": "uk_companies_house",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 36779.0,
+    "p50_ms": 584,
+    "p95_ms": 641,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_companies_house",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 36779.0,
+    "p50_ms": 584,
+    "p95_ms": 728,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_companies_house",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 36779.0,
+    "p50_ms": 535,
+    "p95_ms": 625,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_companies_house",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 36779.0,
+    "p50_ms": 2367,
+    "p95_ms": 23511,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 119185.0,
+    "p50_ms": 440,
+    "p95_ms": 547,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 119185.0,
+    "p50_ms": 169,
+    "p95_ms": 417,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 119185.0,
+    "p50_ms": 168,
+    "p95_ms": 354,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 119185.0,
+    "p50_ms": 1882,
+    "p95_ms": 6252,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_az_real_estate",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 50972.0,
+    "p50_ms": 168,
+    "p95_ms": 179,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_az_real_estate",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 50972.0,
+    "p50_ms": 27,
+    "p95_ms": 174,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_az_real_estate",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 50972.0,
+    "p50_ms": 19,
+    "p95_ms": 125,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_az_real_estate",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 8,
+    "success_rate": 0.8,
+    "bytes_per_success": 50972.0,
+    "p50_ms": 1832,
+    "p95_ms": 30097,
+    "outcomes": {
+      "success": 8,
+      "error": 2
+    }
+  },
+  {
+    "target": "us_nc_real_estate",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 168,
+    "p95_ms": 243,
+    "outcomes": {
+      "other_status": 10
+    }
+  },
+  {
+    "target": "us_nc_real_estate",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 14,
+    "p95_ms": 158,
+    "outcomes": {
+      "other_status": 10
+    }
+  },
+  {
+    "target": "us_nc_real_estate",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 17,
+    "p95_ms": 97,
+    "outcomes": {
+      "other_status": 10
+    }
+  },
+  {
+    "target": "us_nc_real_estate",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 2150,
+    "p95_ms": 4582,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_sec_edgar",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 16610.2,
+    "p50_ms": 116,
+    "p95_ms": 218,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_sec_edgar",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 16501.0,
+    "p50_ms": 15,
+    "p95_ms": 116,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_sec_edgar",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 16501.0,
+    "p50_ms": 13,
+    "p95_ms": 113,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_sec_edgar",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 9,
+    "success_rate": 0.9,
+    "bytes_per_success": 16581.9,
+    "p50_ms": 1682,
+    "p95_ms": 5266,
+    "outcomes": {
+      "success": 9,
+      "server_error": 1
+    }
+  }
+]

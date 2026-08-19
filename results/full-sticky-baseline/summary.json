@@ -1,0 +1,1679 @@
+[
+  {
+    "target": "aliexpress_item",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 77606.0,
+    "p50_ms": 609,
+    "p95_ms": 791,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "aliexpress_item",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 77606.0,
+    "p50_ms": 649,
+    "p95_ms": 912,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "aliexpress_item",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 77606.0,
+    "p50_ms": 452,
+    "p95_ms": 1071,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "aliexpress_item",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 77606.0,
+    "p50_ms": 3455,
+    "p95_ms": 6356,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "canva_template",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 738,
+    "p95_ms": 1022,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "canva_template",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 204,
+    "p95_ms": 306,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "canva_template",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 152,
+    "p95_ms": 161,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "canva_template",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1812,
+    "p95_ms": 2983,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "es_pappers_api",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 291927.0,
+    "p50_ms": 1175,
+    "p95_ms": 1321,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "es_pappers_api",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 291927.0,
+    "p50_ms": 985,
+    "p95_ms": 1221,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "es_pappers_api",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 291927.0,
+    "p50_ms": 1041,
+    "p95_ms": 1225,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "es_pappers_api",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 291927.0,
+    "p50_ms": 4376,
+    "p95_ms": 8021,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "in_epfindia",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 9,
+    "success_rate": 0.9,
+    "bytes_per_success": 51830.8,
+    "p50_ms": 2641,
+    "p95_ms": 30104,
+    "outcomes": {
+      "success": 9,
+      "error": 1
+    }
+  },
+  {
+    "target": "in_epfindia",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 51824.7,
+    "p50_ms": 1265,
+    "p95_ms": 1547,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "in_epfindia",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 8,
+    "success_rate": 0.8,
+    "bytes_per_success": 51826.0,
+    "p50_ms": 1226,
+    "p95_ms": 30559,
+    "outcomes": {
+      "success": 8,
+      "error": 2
+    }
+  },
+  {
+    "target": "in_epfindia",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1324,
+    "p95_ms": 2568,
+    "outcomes": {
+      "server_error": 10
+    }
+  },
+  {
+    "target": "steam_app",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 184362.9,
+    "p50_ms": 411,
+    "p95_ms": 448,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "steam_app",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 184364.2,
+    "p50_ms": 383,
+    "p95_ms": 422,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "steam_app",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 184364.2,
+    "p50_ms": 339,
+    "p95_ms": 496,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "steam_app",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 184362.9,
+    "p50_ms": 1829,
+    "p95_ms": 2994,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_companies_house",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 36791.6,
+    "p50_ms": 581,
+    "p95_ms": 663,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_companies_house",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 36791.6,
+    "p50_ms": 559,
+    "p95_ms": 876,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_companies_house",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 36791.6,
+    "p50_ms": 535,
+    "p95_ms": 626,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_companies_house",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 36791.6,
+    "p50_ms": 2309,
+    "p95_ms": 6629,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 119185.0,
+    "p50_ms": 1436,
+    "p95_ms": 1469,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 119185.0,
+    "p50_ms": 516,
+    "p95_ms": 608,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 119185.0,
+    "p50_ms": 496,
+    "p95_ms": 519,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "uk_fsa_hygiene",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 9,
+    "success_rate": 0.9,
+    "bytes_per_success": 119185.0,
+    "p50_ms": 3597,
+    "p95_ms": 6747,
+    "outcomes": {
+      "success": 9,
+      "server_error": 1
+    }
+  },
+  {
+    "target": "us_al_medical",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 30493.0,
+    "p50_ms": 462,
+    "p95_ms": 606,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_al_medical",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 30493.0,
+    "p50_ms": 417,
+    "p95_ms": 514,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_al_medical",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 30493.0,
+    "p50_ms": 415,
+    "p95_ms": 506,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_al_medical",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 9,
+    "success_rate": 0.9,
+    "bytes_per_success": 30493.0,
+    "p50_ms": 1815,
+    "p95_ms": 5323,
+    "outcomes": {
+      "success": 9,
+      "server_error": 1
+    }
+  },
+  {
+    "target": "us_ar_sos_search",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 334,
+    "p95_ms": 436,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_ar_sos_search",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 342,
+    "p95_ms": 464,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_ar_sos_search",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 231,
+    "p95_ms": 2218,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_ar_sos_search",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 9,
+    "success_rate": 0.9,
+    "bytes_per_success": 18718.0,
+    "p50_ms": 3461,
+    "p95_ms": 34196,
+    "outcomes": {
+      "success": 9,
+      "error": 1
+    }
+  },
+  {
+    "target": "us_az_realestate",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 50972.0,
+    "p50_ms": 184,
+    "p95_ms": 223,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_az_realestate",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 50972.0,
+    "p50_ms": 180,
+    "p95_ms": 299,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_az_realestate",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 50972.0,
+    "p50_ms": 116,
+    "p95_ms": 175,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_az_realestate",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 50972.0,
+    "p50_ms": 1186,
+    "p95_ms": 3111,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_bacb_registry",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 206878.0,
+    "p50_ms": 741,
+    "p95_ms": 773,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_bacb_registry",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 206877.9,
+    "p50_ms": 661,
+    "p95_ms": 724,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_bacb_registry",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 206877.8,
+    "p50_ms": 633,
+    "p95_ms": 687,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_bacb_registry",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 9,
+    "success_rate": 0.9,
+    "bytes_per_success": 206877.9,
+    "p50_ms": 4696,
+    "p95_ms": 14800,
+    "outcomes": {
+      "success": 9,
+      "server_error": 1
+    }
+  },
+  {
+    "target": "us_ca_dca_lookup",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 47717.0,
+    "p50_ms": 608,
+    "p95_ms": 986,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_ca_dca_lookup",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 47717.0,
+    "p50_ms": 608,
+    "p95_ms": 652,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_ca_dca_lookup",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 47717.0,
+    "p50_ms": 547,
+    "p95_ms": 994,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_ca_dca_lookup",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 9,
+    "success_rate": 0.9,
+    "bytes_per_success": 47717.0,
+    "p50_ms": 2405,
+    "p95_ms": 5375,
+    "outcomes": {
+      "success": 9,
+      "server_error": 1
+    }
+  },
+  {
+    "target": "us_co_sos_biz",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 382,
+    "p95_ms": 447,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_co_sos_biz",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 153,
+    "p95_ms": 218,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_co_sos_biz",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 94,
+    "p95_ms": 129,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_co_sos_biz",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 2102,
+    "p95_ms": 3517,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_fl_broward_prop",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 24610.0,
+    "p50_ms": 2314,
+    "p95_ms": 2366,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_fl_broward_prop",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 24610.0,
+    "p50_ms": 388,
+    "p95_ms": 507,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_fl_broward_prop",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 24610.0,
+    "p50_ms": 354,
+    "p95_ms": 367,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_fl_broward_prop",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 24610.0,
+    "p50_ms": 5448,
+    "p95_ms": 7608,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_ia_sos_biz",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 217,
+    "p95_ms": 248,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_ia_sos_biz",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 220,
+    "p95_ms": 410,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_ia_sos_biz",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 167,
+    "p95_ms": 261,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_ia_sos_biz",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1906,
+    "p95_ms": 2481,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_in_bsd_search",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 187,
+    "p95_ms": 205,
+    "outcomes": {
+      "soft_block": 10
+    }
+  },
+  {
+    "target": "us_in_bsd_search",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 162,
+    "p95_ms": 211,
+    "outcomes": {
+      "soft_block": 10
+    }
+  },
+  {
+    "target": "us_in_bsd_search",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 131,
+    "p95_ms": 146,
+    "outcomes": {
+      "soft_block": 10
+    }
+  },
+  {
+    "target": "us_in_bsd_search",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1330,
+    "p95_ms": 10031,
+    "outcomes": {
+      "soft_block": 9,
+      "server_error": 1
+    }
+  },
+  {
+    "target": "us_la_corasearch",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1048,
+    "p95_ms": 1177,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_la_corasearch",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1120,
+    "p95_ms": 1210,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_la_corasearch",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1036,
+    "p95_ms": 2506,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_la_corasearch",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 3172,
+    "p95_ms": 6221,
+    "outcomes": {
+      "challenge": 8,
+      "server_error": 2
+    }
+  },
+  {
+    "target": "us_mn_search",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 48093.0,
+    "p50_ms": 580,
+    "p95_ms": 745,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_mn_search",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 48093.0,
+    "p50_ms": 619,
+    "p95_ms": 711,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_mn_search",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 48093.0,
+    "p50_ms": 429,
+    "p95_ms": 526,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_mn_search",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 5,
+    "success_rate": 0.5,
+    "bytes_per_success": 48093.0,
+    "p50_ms": 5309,
+    "p95_ms": 7270,
+    "outcomes": {
+      "server_error": 5,
+      "success": 5
+    }
+  },
+  {
+    "target": "us_mo_sos_biz",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 173,
+    "p95_ms": 262,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_mo_sos_biz",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 30137,
+    "p95_ms": 30158,
+    "outcomes": {
+      "error": 10
+    }
+  },
+  {
+    "target": "us_mo_sos_biz",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 30118,
+    "p95_ms": 30162,
+    "outcomes": {
+      "error": 10
+    }
+  },
+  {
+    "target": "us_mo_sos_biz",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1481,
+    "p95_ms": 2092,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_nc_realestate",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 181,
+    "p95_ms": 232,
+    "outcomes": {
+      "soft_block": 10
+    }
+  },
+  {
+    "target": "us_nc_realestate",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 149,
+    "p95_ms": 257,
+    "outcomes": {
+      "soft_block": 10
+    }
+  },
+  {
+    "target": "us_nc_realestate",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 123,
+    "p95_ms": 134,
+    "outcomes": {
+      "soft_block": 10
+    }
+  },
+  {
+    "target": "us_nc_realestate",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 2274,
+    "p95_ms": 4451,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_nc_sos_biz",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 161,
+    "p95_ms": 232,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_nc_sos_biz",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 125,
+    "p95_ms": 144,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_nc_sos_biz",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 98,
+    "p95_ms": 110,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_nc_sos_biz",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1792,
+    "p95_ms": 4215,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_ne_corpsearch",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 15481,
+    "p95_ms": 15690,
+    "outcomes": {
+      "server_error": 10
+    }
+  },
+  {
+    "target": "us_ne_corpsearch",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 15340,
+    "p95_ms": 15551,
+    "outcomes": {
+      "error": 10
+    }
+  },
+  {
+    "target": "us_ne_corpsearch",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 30169,
+    "p95_ms": 30181,
+    "outcomes": {
+      "error": 10
+    }
+  },
+  {
+    "target": "us_ne_corpsearch",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 2096,
+    "p95_ms": 2690,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_nv_clark_prop",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 7990.0,
+    "p50_ms": 376,
+    "p95_ms": 504,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_nv_clark_prop",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 7915.0,
+    "p50_ms": 336,
+    "p95_ms": 349,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_nv_clark_prop",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 7915.0,
+    "p50_ms": 328,
+    "p95_ms": 368,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_nv_clark_prop",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 7990.0,
+    "p50_ms": 1673,
+    "p95_ms": 7242,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_nv_esos",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 185,
+    "p95_ms": 235,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_nv_esos",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 171,
+    "p95_ms": 615,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_nv_esos",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 148,
+    "p95_ms": 182,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_nv_esos",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 1552,
+    "p95_ms": 5311,
+    "outcomes": {
+      "server_error": 2,
+      "challenge": 8
+    }
+  },
+  {
+    "target": "us_ri_corpsearch",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 45875.0,
+    "p50_ms": 194,
+    "p95_ms": 217,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_ri_corpsearch",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 30296.0,
+    "p50_ms": 182,
+    "p95_ms": 209,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_ri_corpsearch",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 30296.0,
+    "p50_ms": 135,
+    "p95_ms": 5144,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_ri_corpsearch",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 9,
+    "success_rate": 0.9,
+    "bytes_per_success": 45875.0,
+    "p50_ms": 1655,
+    "p95_ms": 7119,
+    "outcomes": {
+      "success": 9,
+      "server_error": 1
+    }
+  },
+  {
+    "target": "us_sec_edgar",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 16610.2,
+    "p50_ms": 150,
+    "p95_ms": 588,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_sec_edgar",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 16501.0,
+    "p50_ms": 115,
+    "p95_ms": 3089,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_sec_edgar",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 16501.0,
+    "p50_ms": 204,
+    "p95_ms": 17587,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_sec_edgar",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 16577.9,
+    "p50_ms": 1929,
+    "p95_ms": 14763,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_tx_dallas_prop",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 39794.0,
+    "p50_ms": 354,
+    "p95_ms": 1134,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_tx_dallas_prop",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 34739.0,
+    "p50_ms": 314,
+    "p95_ms": 663,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_tx_dallas_prop",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 34739.0,
+    "p50_ms": 267,
+    "p95_ms": 290,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_tx_dallas_prop",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 39794.0,
+    "p50_ms": 1815,
+    "p95_ms": 4743,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_tx_harris_prop",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 221,
+    "p95_ms": 286,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_tx_harris_prop",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 208,
+    "p95_ms": 323,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_tx_harris_prop",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 152,
+    "p95_ms": 329,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_tx_harris_prop",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 2063,
+    "p95_ms": 5304,
+    "outcomes": {
+      "challenge": 9,
+      "server_error": 1
+    }
+  },
+  {
+    "target": "us_tx_tdlr_lookup",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 187590.0,
+    "p50_ms": 551,
+    "p95_ms": 648,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_tx_tdlr_lookup",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 187590.0,
+    "p50_ms": 529,
+    "p95_ms": 608,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_tx_tdlr_lookup",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 187590.0,
+    "p50_ms": 495,
+    "p95_ms": 596,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_tx_tdlr_lookup",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 187590.0,
+    "p50_ms": 2665,
+    "p95_ms": 5150,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_ut_bes",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 786,
+    "p95_ms": 1027,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_ut_bes",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 589,
+    "p95_ms": 714,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_ut_bes",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 485,
+    "p95_ms": 2268,
+    "outcomes": {
+      "blocked": 10
+    }
+  },
+  {
+    "target": "us_ut_bes",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 0,
+    "success_rate": 0.0,
+    "bytes_per_success": null,
+    "p50_ms": 3768,
+    "p95_ms": 4443,
+    "outcomes": {
+      "challenge": 10
+    }
+  },
+  {
+    "target": "us_va_dhp_lookup",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 26534.0,
+    "p50_ms": 251,
+    "p95_ms": 268,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_va_dhp_lookup",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 26534.0,
+    "p50_ms": 190,
+    "p95_ms": 276,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_va_dhp_lookup",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 26534.0,
+    "p50_ms": 162,
+    "p95_ms": 376,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_va_dhp_lookup",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 26534.0,
+    "p50_ms": 2592,
+    "p95_ms": 10373,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_wa_king_prop",
+    "arm": "dc_antidetect",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 53372.0,
+    "p50_ms": 912,
+    "p95_ms": 1032,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_wa_king_prop",
+    "arm": "dc_plain",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 51816.0,
+    "p50_ms": 559,
+    "p95_ms": 843,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_wa_king_prop",
+    "arm": "direct",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 51816.0,
+    "p50_ms": 499,
+    "p95_ms": 727,
+    "outcomes": {
+      "success": 10
+    }
+  },
+  {
+    "target": "us_wa_king_prop",
+    "arm": "residential",
+    "requests": 10,
+    "successes": 10,
+    "success_rate": 1.0,
+    "bytes_per_success": 53372.0,
+    "p50_ms": 2296,
+    "p95_ms": 3519,
+    "outcomes": {
+      "success": 10
+    }
+  }
+]
